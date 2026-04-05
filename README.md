@@ -1,19 +1,4 @@
 
----
-title: Automated Legal Document Review (ALDR)
-emoji: ⚖️
-colorFrom: indigo
-colorTo: blue
-sdk: docker
-pinned: false
-tags:
-  - openenv
-  - legal
-  - compliance
-  - nlp
-  - document-review
----
-
 # ⚖️ ALDR — Automated Legal Document Review
 
 **OpenEnv Environment** | Version 1.0.0

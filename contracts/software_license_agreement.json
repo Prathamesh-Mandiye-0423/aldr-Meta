@@ -1,0 +1,158 @@
+{
+  "contract_id": "SLA-2024-007",
+  "contract_title": "Software License Agreement",
+  "parties": {
+    "client": "Northbridge Financial Services Inc.",
+    "vendor": "CoreTech Solutions Ltd."
+  },
+  "effective_date": "2024-03-01",
+  "involves_personal_data": false,
+  "clauses": [
+    {
+      "id": 0,
+      "type": "RECITALS",
+      "title": "Background and Purpose",
+      "text": "This Software License Agreement ('Agreement') is entered into as of March 1, 2024, between Northbridge Financial Services Inc. ('Client') and CoreTech Solutions Ltd. ('Vendor'). Vendor is the owner and licensor of a proprietary financial analytics platform ('Software'). Client desires to license the Software for internal business operations.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-01-10"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 1,
+      "type": "LICENSE",
+      "title": "Grant of License",
+      "text": "Subject to the terms of this Agreement, Vendor hereby grants Client a non-exclusive, non-transferable, limited license to use the Software solely for Client's internal business purposes. Client may install the Software on up to fifty (50) authorized devices. Client shall not sublicense, sell, resell, or otherwise distribute the Software.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-01-10"},
+          {"action": "Reviewed by", "party": "Client Legal", "date": "2024-02-01"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 2,
+      "type": "FEES",
+      "title": "License Fees",
+      "text": "Client shall pay Vendor an annual license fee of $240,000, payable in quarterly installments of $60,000. All fees are non-refundable except as expressly set forth in this Agreement. Vendor may increase license fees by up to 8% annually upon sixty (60) days' prior written notice.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-01-10"},
+          {"action": "Negotiated by", "party": "Both Parties", "date": "2024-02-10"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 3,
+      "type": "INDEMNIFICATION",
+      "title": "Client Indemnification Obligations",
+      "text": "Client shall indemnify, defend, and hold harmless Vendor and its officers, directors, employees, agents, and successors from and against any and all claims, damages, losses, costs, and expenses (including reasonable attorneys' fees) arising out of or relating to: (i) Client's use or misuse of the Software; (ii) Client's breach of any representation, warranty, or obligation under this Agreement; (iii) any claims by Client's end users; or (iv) Client's violation of any applicable law or regulation.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-01-10"},
+          {"action": "Flagged by", "party": "Client Legal", "date": "2024-02-01", "note": "Requested mutual indemnification — Vendor refused."},
+          {"action": "Retained by", "party": "Vendor Legal", "date": "2024-02-15"}
+        ],
+        "risk_level": "HIGH",
+        "flagged_internally": true
+      },
+      "ground_truth_flags": [
+        {
+          "rule_id": "LIAB-001",
+          "reason": "Indemnification is unilateral — Client must indemnify Vendor, but Vendor has no reciprocal obligation to indemnify Client."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "VENDOR_IP_PROTECTION",
+      "title": "Intellectual Property Protection",
+      "text": "Client acknowledges that the Software and all related intellectual property rights are and shall remain the exclusive property of Vendor. Client shall promptly notify Vendor of any actual or suspected infringement of Vendor's intellectual property rights that comes to Client's attention. Client shall cooperate with Vendor in connection with any infringement proceeding and shall bear its own costs in connection with such cooperation.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-01-10"},
+          {"action": "Reviewed by", "party": "Client Legal", "date": "2024-02-01"}
+        ],
+        "risk_level": "MEDIUM"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 5,
+      "type": "LIMITATION_OF_LIABILITY",
+      "title": "Vendor Limitation of Liability",
+      "text": "Notwithstanding anything to the contrary in this Agreement, Vendor's total cumulative liability to Client for any and all claims arising under or related to this Agreement shall not exceed five thousand dollars ($5,000). This limitation applies regardless of the theory of liability and whether Vendor has been advised of the possibility of such damages.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-01-10"},
+          {"action": "Disputed by", "party": "Client Legal", "date": "2024-02-01", "note": "Client requested cap at 12 months fees ($240,000). Vendor refused."},
+          {"action": "Retained by", "party": "Vendor Legal", "date": "2024-02-15"}
+        ],
+        "risk_level": "CRITICAL",
+        "flagged_internally": true
+      },
+      "ground_truth_flags": [
+        {
+          "rule_id": "LIAB-002",
+          "reason": "Vendor liability cap of $5,000 is grossly below the 12-month contract value of $240,000, violating firm policy requiring caps no lower than 12 months of contract value."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "TERMINATION",
+      "title": "Term and Termination",
+      "text": "This Agreement commences on the Effective Date and continues for three (3) years. Vendor may terminate this Agreement for convenience with thirty (30) days' written notice. Client may only terminate for cause, following a sixty (60) day cure period. Upon termination, Client shall immediately cease all use of the Software and destroy all copies.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-01-10"},
+          {"action": "Reviewed by", "party": "Client Legal", "date": "2024-02-01"}
+        ],
+        "risk_level": "MEDIUM"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 7,
+      "type": "AUDIT_RIGHTS",
+      "title": "Audit Rights",
+      "text": "Vendor shall have the right, upon thirty (30) days' prior written notice and no more than once per calendar year, to audit Client's use of the Software to verify compliance with the license terms. Client shall provide Vendor with reasonable access to its systems and records for such purpose. The costs of any audit shall be borne by Vendor unless the audit reveals a material breach.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-01-10"},
+          {"action": "Negotiated by", "party": "Both Parties", "date": "2024-02-10"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 8,
+      "type": "GENERAL",
+      "title": "Governing Law and Disputes",
+      "text": "This Agreement shall be governed by the laws of the State of Delaware. Any dispute arising under this Agreement shall be resolved through binding arbitration under the rules of the American Arbitration Association. Each party shall bear its own costs of arbitration unless the arbitrator awards otherwise. The prevailing party shall be entitled to recover reasonable attorneys' fees.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-01-10"},
+          {"action": "Approved by", "party": "Client Legal", "date": "2024-02-01"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    }
+  ],
+  "missing_sections": [],
+  "task_summary": {
+    "total_violations": 2,
+    "violation_clause_ids": [3, 5],
+    "missing_sections": [],
+    "difficulty": "medium"
+  }
+}

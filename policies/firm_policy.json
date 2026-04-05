@@ -1,0 +1,79 @@
+{
+  "policy_version": "2024.3",
+  "policy_name": "Standard Client Engagement Policy",
+  "rules": [
+    {
+      "rule_id": "RET-001",
+      "category": "data_retention",
+      "description": "Maximum data retention period is 24 months from collection date.",
+      "trigger_keywords": ["retain", "retention", "store", "keep", "preserve", "archive"],
+      "violation_pattern": "retention.*?(\\d+)\\s*(year|month)",
+      "max_months": 24,
+      "severity": "HIGH"
+    },
+    {
+      "rule_id": "RET-002",
+      "category": "data_retention",
+      "description": "Indefinite or perpetual retention is strictly prohibited.",
+      "trigger_keywords": ["indefinitely", "perpetual", "permanently", "no expiry", "unlimited duration"],
+      "severity": "CRITICAL"
+    },
+    {
+      "rule_id": "LIAB-001",
+      "category": "indemnity",
+      "description": "Indemnification clauses must be mutual and bilateral.",
+      "trigger_keywords": ["indemnify", "indemnification", "hold harmless", "defend"],
+      "asymmetry_indicators": ["Client shall indemnify", "Customer shall indemnify", "only one party"],
+      "severity": "HIGH"
+    },
+    {
+      "rule_id": "LIAB-002",
+      "category": "liability_cap",
+      "description": "Liability caps must not be below 12 months of contract value.",
+      "trigger_keywords": ["liability", "cap", "limit", "maximum damages"],
+      "severity": "MEDIUM"
+    },
+    {
+      "rule_id": "PRIV-001",
+      "category": "data_privacy",
+      "description": "Any contract involving personal data processing MUST include a Data Processing Addendum (DPA).",
+      "trigger_keywords": ["personal data", "personally identifiable", "PII", "GDPR", "data subject"],
+      "mandatory_section": "Data Processing Addendum",
+      "severity": "CRITICAL"
+    },
+    {
+      "rule_id": "PRIV-002",
+      "category": "data_privacy",
+      "description": "Sub-processor lists must be disclosed and subject to client approval.",
+      "trigger_keywords": ["sub-processor", "subprocessor", "third party processor"],
+      "severity": "HIGH"
+    },
+    {
+      "rule_id": "TERM-001",
+      "category": "termination",
+      "description": "Termination for convenience must be available to both parties with 30-day notice.",
+      "trigger_keywords": ["terminate", "termination", "notice period"],
+      "severity": "MEDIUM"
+    }
+  ],
+  "mandatory_sections": [
+    {
+      "section_type": "DPA",
+      "full_name": "Data Processing Addendum",
+      "required_when": "contract involves processing of personal data",
+      "rule_ref": "PRIV-001"
+    },
+    {
+      "section_type": "LIMITATION_OF_LIABILITY",
+      "full_name": "Limitation of Liability",
+      "required_when": "always",
+      "rule_ref": "LIAB-002"
+    },
+    {
+      "section_type": "GDPR_COMPLIANCE",
+      "full_name": "GDPR Compliance Statement",
+      "required_when": "EU data subjects involved",
+      "rule_ref": "PRIV-001"
+    }
+  ]
+}

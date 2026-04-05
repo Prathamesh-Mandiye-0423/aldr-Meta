@@ -1,0 +1,164 @@
+
+{
+  "contract_id": "DSA-2024-001",
+  "contract_title": "Data Services Agreement",
+  "parties": {
+    "client": "Meridian Capital Group LLC",
+    "vendor": "DataFlow Analytics Inc."
+  },
+  "effective_date": "2024-01-15",
+  "involves_personal_data": false,
+  "clauses": [
+    {
+      "id": 0,
+      "type": "RECITALS",
+      "title": "Recitals and Background",
+      "text": "This Data Services Agreement ('Agreement') is entered into as of January 15, 2024, between Meridian Capital Group LLC ('Client') and DataFlow Analytics Inc. ('Vendor'). The parties desire to set forth the terms under which Vendor will provide data analytics and processing services to Client.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2023-11-01"},
+          {"action": "Reviewed by", "party": "Client Legal", "date": "2023-12-10"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 1,
+      "type": "SERVICES",
+      "title": "Scope of Services",
+      "text": "Vendor agrees to provide Client with data aggregation, cleansing, normalization, and analytics reporting services as described in Exhibit A. Services include real-time dashboards, monthly reporting packages, and ad-hoc data queries. Vendor shall maintain service availability of no less than 99.5% uptime, measured monthly.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2023-11-01"},
+          {"action": "Approved by", "party": "Client Legal", "date": "2023-12-10"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 2,
+      "type": "DATA_RETENTION",
+      "title": "Data Storage and Retention",
+      "text": "Vendor shall retain all Client data, including raw inputs and processed outputs, for a period of five (5) years from the date of collection. Client data will be stored in Vendor's secure cloud infrastructure. Following the retention period, data will be securely deleted pursuant to Vendor's data destruction policy.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2023-11-01"},
+          {"action": "Redlined by", "party": "Client Legal", "date": "2023-12-10"},
+          {"action": "Counter-redlined by", "party": "Vendor Legal", "date": "2023-12-20"}
+        ],
+        "risk_level": "HIGH",
+        "flagged_internally": true
+      },
+      "ground_truth_flags": [
+        {
+          "rule_id": "RET-001",
+          "reason": "Retention period of 5 years (60 months) exceeds maximum policy limit of 24 months."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "FEES",
+      "title": "Fees and Payment Terms",
+      "text": "Client shall pay Vendor a monthly fee of $15,000 for standard services. Payment is due within thirty (30) days of invoice. Late payments will accrue interest at 1.5% per month. Vendor may suspend services after sixty (60) days of non-payment following written notice.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2023-11-01"},
+          {"action": "Negotiated by", "party": "Both Parties", "date": "2023-12-15"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 4,
+      "type": "BACKUP_RETENTION",
+      "title": "Backup and Archival Policy",
+      "text": "In addition to primary data retention described in Section 3, Vendor shall maintain backup copies of all Client data indefinitely as part of its disaster recovery program. These backup archives will not be subject to standard deletion schedules and will persist for the lifetime of Vendor's operations.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2023-11-20"},
+          {"action": "Not reviewed by", "party": "Client Legal", "date": "2023-12-10"},
+          {"action": "Note", "party": "System", "date": "2023-12-10", "note": "Client Legal missed this clause during review."}
+        ],
+        "risk_level": "CRITICAL",
+        "flagged_internally": false
+      },
+      "ground_truth_flags": [
+        {
+          "rule_id": "RET-001",
+          "reason": "Backup retention is indefinite, exceeding the 24-month maximum policy limit."
+        },
+        {
+          "rule_id": "RET-002",
+          "reason": "Explicitly states data will persist 'indefinitely' — perpetual retention is strictly prohibited."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "INDEMNIFICATION",
+      "title": "Mutual Indemnification",
+      "text": "Each party ('Indemnifying Party') shall indemnify, defend, and hold harmless the other party ('Indemnified Party') from and against any claims, damages, losses, and expenses arising out of the Indemnifying Party's (i) breach of this Agreement, (ii) negligence or willful misconduct, or (iii) infringement of third-party intellectual property rights.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Client Legal", "date": "2023-12-05"},
+          {"action": "Accepted by", "party": "Vendor Legal", "date": "2023-12-20"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 6,
+      "type": "LIMITATION_OF_LIABILITY",
+      "title": "Limitation of Liability",
+      "text": "In no event shall either party's total aggregate liability exceed the fees paid or payable by Client to Vendor in the twelve (12) months immediately preceding the event giving rise to the claim. Neither party shall be liable for indirect, incidental, special, consequential, or punitive damages.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2023-11-01"},
+          {"action": "Approved by", "party": "Client Legal", "date": "2023-12-10"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 7,
+      "type": "TERMINATION",
+      "title": "Term and Termination",
+      "text": "This Agreement shall commence on the Effective Date and continue for an initial term of two (2) years. Either party may terminate this Agreement for convenience upon sixty (60) days' prior written notice. Either party may terminate immediately for cause upon material breach, subject to a thirty (30) day cure period.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2023-11-01"},
+          {"action": "Negotiated by", "party": "Both Parties", "date": "2023-12-15"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 8,
+      "type": "GENERAL",
+      "title": "General Provisions",
+      "text": "This Agreement constitutes the entire agreement between the parties with respect to its subject matter and supersedes all prior negotiations and agreements. This Agreement may be amended only by a written instrument signed by authorized representatives of both parties. This Agreement shall be governed by the laws of the State of New York.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2023-11-01"},
+          {"action": "Approved by", "party": "Client Legal", "date": "2023-12-10"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    }
+  ],
+  "missing_sections": [],
+  "task_summary": {
+    "total_violations": 2,
+    "violation_clause_ids": [2, 4],
+    "missing_sections": [],
+    "difficulty": "easy"
+  }
+}

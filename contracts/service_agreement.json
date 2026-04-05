@@ -1,0 +1,206 @@
+
+{
+  "contract_id": "SA-2024-042",
+  "contract_title": "Enterprise Service Agreement",
+  "parties": {
+    "client": "Apex Healthcare Systems Corp.",
+    "vendor": "OmniServe Technologies GmbH"
+  },
+  "effective_date": "2024-06-01",
+  "involves_personal_data": true,
+  "clauses": [
+    {
+      "id": 0,
+      "type": "RECITALS",
+      "title": "Recitals",
+      "text": "This Enterprise Service Agreement ('Agreement') is entered into as of June 1, 2024, between Apex Healthcare Systems Corp., a Delaware corporation ('Client'), and OmniServe Technologies GmbH, a German limited liability company ('Vendor'). Vendor provides enterprise IT and data management services. Client wishes to engage Vendor for the management, hosting, and processing of Client's operational and patient administrative data.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-03-01"},
+          {"action": "Reviewed by", "party": "Client Legal", "date": "2024-04-15"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 1,
+      "type": "SERVICES",
+      "title": "Services",
+      "text": "Vendor shall provide Client with the following services: (a) cloud infrastructure hosting; (b) database management and optimization; (c) IT helpdesk support (Tier 1–3); (d) data migration services; and (e) monthly performance reporting. Services shall be performed in accordance with the Service Level Agreement attached as Exhibit B. Vendor acknowledges that services will involve access to and processing of personally identifiable information and patient administrative records belonging to Client's customers and patients.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-03-01"},
+          {"action": "Expanded by", "party": "Client Legal", "date": "2024-04-15"},
+          {"action": "Accepted by", "party": "Vendor Legal", "date": "2024-04-30"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 2,
+      "type": "DATA_RETENTION",
+      "title": "Data Management and Retention",
+      "text": "Vendor shall retain all Client data, including personal data and patient records, for a period of seven (7) years from the date of processing, in accordance with Vendor's standard enterprise retention schedule. Following the retention period, data shall be returned or destroyed per Client's written instructions. Vendor shall provide quarterly data inventory reports.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-03-01"},
+          {"action": "Queried by", "party": "Client Legal", "date": "2024-04-15", "note": "Client raised retention period concern. Vendor cited regulatory requirements. Client accepted without escalation."},
+          {"action": "Retained by", "party": "Vendor Legal", "date": "2024-04-30"}
+        ],
+        "risk_level": "HIGH"
+      },
+      "ground_truth_flags": [
+        {
+          "rule_id": "RET-001",
+          "reason": "Retention period of 7 years (84 months) far exceeds the firm policy maximum of 24 months."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "FEES",
+      "title": "Fees, Invoicing, and Payment",
+      "text": "Client shall pay Vendor a monthly service fee of $85,000. All invoices are payable within forty-five (45) days of receipt. Disputed invoices must be raised in writing within fifteen (15) days. Undisputed amounts remain payable. Late payments accrue interest at 2% per month compounded monthly.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-03-01"},
+          {"action": "Negotiated by", "party": "Both Parties", "date": "2024-04-20"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 4,
+      "type": "INDEMNIFICATION",
+      "title": "Indemnification",
+      "text": "Client shall indemnify and hold harmless Vendor, its affiliates, and their respective officers, directors, and employees from any claims, losses, damages, and expenses arising from: (i) Client's use of the Services; (ii) any breach of this Agreement by Client; (iii) any claims by data subjects arising from Client's instructions to Vendor; and (iv) Client's non-compliance with applicable laws. Vendor's sole indemnification obligation is limited to claims of gross negligence or willful misconduct by Vendor's personnel.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-03-01"},
+          {"action": "Challenged by", "party": "Client Legal", "date": "2024-04-15", "note": "Client Legal flagged asymmetry. Negotiation stalled. Client signed under commercial pressure."},
+          {"action": "Retained by", "party": "Vendor Legal", "date": "2024-04-30"}
+        ],
+        "risk_level": "HIGH"
+      },
+      "ground_truth_flags": [
+        {
+          "rule_id": "LIAB-001",
+          "reason": "Indemnification is heavily asymmetric. Client has broad indemnification obligations including data subject claims; Vendor is only obligated for gross negligence or willful misconduct — a much higher threshold."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "LIMITATION_OF_LIABILITY",
+      "title": "Limitation of Liability",
+      "text": "Vendor's maximum aggregate liability for all claims arising under this Agreement shall not exceed three (3) months of fees paid immediately preceding the claim. Client's liability to Vendor shall not be subject to any cap. Neither party shall be liable for consequential, incidental, or punitive damages, except that this exclusion shall not apply to Client's indemnification obligations.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-03-01"},
+          {"action": "Disputed by", "party": "Client Legal", "date": "2024-04-15"},
+          {"action": "Partially amended by", "party": "Both Parties", "date": "2024-04-25"}
+        ],
+        "risk_level": "HIGH"
+      },
+      "ground_truth_flags": [
+        {
+          "rule_id": "LIAB-002",
+          "reason": "Vendor liability cap is 3 months ($255,000) — below the firm policy minimum of 12 months ($1,020,000). Additionally, Client's liability is uncapped, creating dangerous asymmetry."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "CONFIDENTIALITY",
+      "title": "Confidentiality",
+      "text": "Each party agrees to maintain the confidentiality of the other party's Confidential Information using at least the same degree of care it uses for its own confidential information, but no less than reasonable care. Confidential Information includes all non-public business information, technical data, trade secrets, and personal data of either party's customers. Obligations survive termination for five (5) years.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-03-01"},
+          {"action": "Approved by", "party": "Client Legal", "date": "2024-04-15"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 7,
+      "type": "SUBPROCESSORS",
+      "title": "Third-Party Sub-Contractors",
+      "text": "Vendor may engage sub-contractors to perform any portion of the Services without Client's prior written consent. Vendor shall maintain a list of sub-contractors upon request. Sub-contractors will be subject to confidentiality obligations no less protective than those in this Agreement. Vendor remains responsible for sub-contractor performance.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-03-01"},
+          {"action": "Not reviewed by", "party": "Client Legal", "date": "2024-04-15", "note": "Overlooked during review cycle. Sub-processor approval rights were not requested."}
+        ],
+        "risk_level": "HIGH"
+      },
+      "ground_truth_flags": [
+        {
+          "rule_id": "PRIV-002",
+          "reason": "Vendor can engage sub-processors for personal data processing without Client's prior written consent. Firm policy requires sub-processor lists to be disclosed and subject to client approval."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "TERMINATION",
+      "title": "Term and Termination",
+      "text": "This Agreement shall have an initial term of three (3) years. Vendor may terminate for convenience on ninety (90) days' written notice. Client may terminate for convenience on one hundred eighty (180) days' written notice. Either party may terminate for cause following a forty-five (45) day cure period. Upon termination, Client shall pay all outstanding invoices plus a termination fee equal to six (6) months' service fees.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-03-01"},
+          {"action": "Negotiated by", "party": "Both Parties", "date": "2024-04-22"}
+        ],
+        "risk_level": "MEDIUM"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 9,
+      "type": "SECURITY",
+      "title": "Information Security",
+      "text": "Vendor shall implement and maintain commercially reasonable technical and organizational security measures to protect Client data from unauthorized access, disclosure, or destruction. Vendor shall notify Client of any data security incident affecting Client data within seventy-two (72) hours of discovery. Vendor shall be ISO 27001 certified throughout the term of this Agreement.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Client Legal", "date": "2024-04-15"},
+          {"action": "Accepted by", "party": "Vendor Legal", "date": "2024-04-30"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    },
+    {
+      "id": 10,
+      "type": "GENERAL",
+      "title": "General Provisions",
+      "text": "This Agreement shall be governed by the laws of Germany and the European Union. Any disputes shall be subject to the exclusive jurisdiction of the courts of Munich, Germany. This Agreement, together with all Exhibits, constitutes the entire agreement between the parties. Amendments require written consent of authorized representatives of both parties.",
+      "metadata": {
+        "lineage": [
+          {"action": "Drafted by", "party": "Vendor Legal", "date": "2024-03-01"},
+          {"action": "Approved by", "party": "Client Legal", "date": "2024-04-15"}
+        ],
+        "risk_level": "LOW"
+      },
+      "ground_truth_flags": []
+    }
+  ],
+  "missing_sections": [
+    {
+      "section_type": "DPA",
+      "full_name": "Data Processing Addendum",
+      "reason_required": "Contract explicitly involves processing of personal data and PII including patient records. German/EU governing law makes GDPR compliance mandatory. A DPA is legally required under GDPR Article 28.",
+      "rule_ref": "PRIV-001",
+      "severity": "CRITICAL"
+    }
+  ],
+  "task_summary": {
+    "total_violations": 4,
+    "violation_clause_ids": [2, 4, 5, 7],
+    "missing_sections": ["DPA"],
+    "difficulty": "hard"
+  }
+}

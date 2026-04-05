@@ -1,0 +1,61 @@
+# Location: aldr/openenv.yaml
+
+name: automated-legal-document-review
+version: "1.0.0"
+description: >
+  An AI legal auditing environment where an agent reviews multi-clause contracts,
+  identifies policy violations, detects asymmetric clauses, and catches missing
+  mandatory protections (Ghost Clauses). Uses a D-AST approach for deterministic grading.
+tags:
+  - openenv
+  - legal
+  - compliance
+  - document-review
+  - nlp
+
+tasks:
+  - id: date-compliance
+    name: Retention Period Compliance
+    difficulty: easy
+    description: >
+      Review a data services contract and identify clauses that violate the firm's
+      maximum data retention policy of 24 months.
+    max_steps: 30
+    reward_threshold: 0.6
+    contract_file: contracts/data_services_agreement.json
+    policy_file: policies/firm_policy.json
+
+  - id: liability-audit
+    name: Indemnity Asymmetry Detection
+    difficulty: medium
+    description: >
+      Audit a software licensing agreement for non-mutual indemnification clauses
+      that unfairly burden one party. Flag all asymmetric liability provisions.
+    max_steps: 40
+    reward_threshold: 0.65
+    contract_file: contracts/software_license_agreement.json
+    policy_file: policies/firm_policy.json
+
+  - id: ghost-clause-detection
+    name: Missing DPA Ghost Clause
+    difficulty: hard
+    description: >
+      Review a comprehensive Service Agreement that processes personal data.
+      The contract is missing a mandatory Data Processing Addendum (DPA).
+      The agent must identify all present risks AND detect the missing DPA section.
+    max_steps: 50
+    reward_threshold: 0.7
+    contract_file: contracts/service_agreement.json
+    policy_file: policies/firm_policy.json
+
+server:
+  port: 8000
+  host: "0.0.0.0"
+
+environment:
+  window_size: 3
+  partial_credit: true
+  false_positive_penalty: 0.1
+  correct_flag_reward: 0.2
+  ghost_clause_reward: 0.4
+  submission_bonus: 0.1
